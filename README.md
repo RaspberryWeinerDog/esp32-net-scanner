@@ -122,8 +122,8 @@
 - Уровень сигнала RSSI.
 - Получила ли ESP32 IP-адрес.
 
-==🔴ВНИМАНИЕ!!!                                ==
-==🔴ESP32-WROOM-32 не поддерживает Wi-Fi 5 ГГц.==
+ВНИМАНИЕ!!!                                
+ESP32-WROOM-32 не поддерживает Wi-Fi 5 ГГц.
 
 ### Диагностика системных ошибок
 
@@ -131,8 +131,8 @@
 
 При возникновении ошибок NVS настройки могут не сохраняться после перезагрузки. В таком случае можно воспользоваться Factory reset.
 
-==🔴ВНИМАНИЕ!!!  Factory reset удаляет сохранённые настройки==
-==🔴приложения, профили Wi-Fi и добавленные устройства.     ==
+ВНИМАНИЕ!!! 
+Factory reset удаляет сохранённые настройки приложения, профили Wi-Fi и добавленные устройства.     
 
 ### Возможные проблемы при загрузке прошивки
 
@@ -272,8 +272,8 @@ If the device cannot detect or connect to a network, check the following:
 - The RSSI signal strength.
 - Whether the ESP32 has obtained an IP address.
 
-==🔴WARNING!!!                                   ==
-==🔴ESP32-WROOM-32 does not support 5 GHz Wi-Fi. ==
+WARNING!!!                                   
+ESP32-WROOM-32 does not support 5 GHz Wi-Fi. 
 
 ### System error diagnostics
 
@@ -281,8 +281,8 @@ Go to Settings → System info to view information about the device's current st
 
 If NVS errors occur, settings may not be saved after a restart. In this case, you can try using Factory reset.
 
-==🔴WARNING!!! Factory reset deletes saved application settings, ==
-==🔴Wi-Fi profiles, and added devices.                           ==
+WARNING!!! 
+Factory reset deletes saved application settings, Wi-Fi profiles, and added devices.                  
 
 ### Possible firmware upload issues
 
