@@ -1,18 +1,46 @@
 #pragma once
+#include <stdint.h>
 
-#include <stddef.h>
+namespace wifiService {
+void page();
+void settings();
+void selectSignal();
+void begin();
+void tick();
+void forgetAll();
+bool scanning();
+bool connected();
+unsigned long secondsOnline();
+unsigned long drops();
+unsigned long reconnects();
+void resetCounts();
+const char* status();
+}
 
-struct Service {
-    const char* label;
-    void (*run)();
-};
+namespace signalService {
+void page();
+void tick();
+void monitor(const char* ssid, const uint8_t* bssid);
+void clear();
+}
 
-extern const Service services[];
-extern const size_t serviceCount;
+namespace channelService { void page(); }
+namespace networkService {
+void page();
+void tick();
+void clear();
+}
+namespace pingService {
+void page();
+void tick();
+void clear();
+}
+namespace portService {
+void page();
+void tick();
+void clear();
+}
 
-void service_1();
-void service_2();
-void service_3();
-void service_4();
-void service_5();
-void service_6();
+void settingsPage();
+void mainPage();
+void tickServices();
